@@ -61,7 +61,7 @@ const Tooltip = React.forwardRef<HTMLDivElement, TooltipProps>(
     ref
   ) => {
     const [isVisible, setIsVisible] = useState(false);
-    const [showTimeout, setShowTimeout] = useState<NodeJS.Timeout | null>(null);
+    const [showTimeout, setShowTimeout] = useState<ReturnType<typeof setTimeout> | null>(null);
 
     const handleMouseEnter = () => {
       if (disabled) return;
