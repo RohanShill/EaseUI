@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npx vite build --config vite.config.app.ts",
+  "outputDirectory": "dist-app",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
